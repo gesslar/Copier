@@ -3,6 +3,10 @@
   "author": {
     "name": "gesslar"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gesslar/Copier.git"
+  },
   "version": "2.0.1",
   "scripts": {
     "build": "npx -y @gesslar/muddy",
@@ -10,6 +14,7 @@
     "major": "npx -y @gesslar/muddy version major --package && npm i",
     "minor": "npx -y @gesslar/muddy version minor --package && npm i",
     "patch": "npx -y @gesslar/muddy version patch --package && npm i",
+    "check": "npx -y npm-check-updates",
     "update": "npx -y npm-check-updates -u && npm install"
   },
   "license": "0BSD"
